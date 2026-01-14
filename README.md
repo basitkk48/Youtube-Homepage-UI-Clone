@@ -22,9 +22,9 @@ This is a **YouTube Clone** project built using **HTML**, **CSS**, **JavaScript*
 - **Bootstrap**: Responsive design and pre-built components.
 - **Font Awesome**: Icons for buttons and links.
 
- ## Developed by **Syed Haider Abbas Zaidi**  
-- [GitHub](https://github.com/haider14-9abbaas)
-- [LinkedIn](https://www.linkedin.com/in/syed-haider-abbas-zaidi-132525215/)
+ ## Developed by **Abdul Basit**  
+- [GitHub](https://github.com/basitkk48)
+- [LinkedIn](https://www.linkedin.com/in/abdul-basit-kk-554012309/)
 
   ## Disclaimer
   This project is for educational purposes only and is not affiliated with or endorsed by The Coca-Cola Company.
